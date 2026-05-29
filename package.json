@@ -1,0 +1,17 @@
+{
+  "name": "obsidian-github-activity",
+  "version": "0.1.0",
+  "description": "Obsidian plugin to insert a GitHub commit report into daily notes",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs && npm run deploy",
+    "deploy": "cp dist/main.js dist/manifest.json /Users/hugofluhr/hfluhr_vault/.obsidian/plugins/github-activity/",
+    "dev": "node esbuild.config.mjs --watch"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "esbuild": "^0.21.0",
+    "obsidian": "latest",
+    "typescript": "^5.0.0"
+  }
+}
